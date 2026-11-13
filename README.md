@@ -12,8 +12,11 @@
 
 The bigger projects here are a Llama-style language model written without `transformers`, a RAG engine with its own
 HNSW index, an AlphaZero agent graded against a perfect solver, a flow-matching image model, a two-stage recommender,
-and an IDE that draws a repository as a honeycomb. On the smaller ones I care about the same thing: an
-honest evaluation against a simple baseline. A few READMEs here say the baseline won, and that's on purpose.
+a multi-agent system measured against a single-shot baseline, and an IDE that draws a repository as a honeycomb. On
+the smaller ones I care about the same thing: an honest evaluation against a simple baseline, and I keep measuring
+after the model is "done" -- whether an aligned model actually got better or just learned to look better
+(`forge-align`), and whether a deployed one is still any good once the input it sees has moved on (`sentinel`). A
+few READMEs here say the baseline won, and that's on purpose.
 
 Outside of machine learning I play CTFs (mostly reversing and pwn) and build the tools I want while doing it.
 
@@ -64,6 +67,20 @@ Outside of machine learning I play CTFs (mostly reversing and pwn) and build the
       <br><br><sub>PyTorch · LightGBM · FastAPI</sub>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/EllE961/forge-align"><img src="https://raw.githubusercontent.com/EllE961/forge-align/main/docs/assets/beta_sweep.png" alt="Forge-Align: constraint satisfaction vs. held-out fluency across four DPO beta values"></a>
+      <h3><a href="https://github.com/EllE961/forge-align">forge-align</a></h3>
+      DPO alignment from scratch for <code>forge-llm</code>, built to catch reward hacking if it happens. It didn't: the tightest beta overfit 28 preference pairs and got worse on every axis, the loosest generalised best and came out more fluent, not less -- reported as measured.
+      <br><br><sub>PyTorch · DPO · reward modelling</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/EllE961/council"><img src="https://raw.githubusercontent.com/EllE961/council/main/docs/assets/scaling.png" alt="Council: accuracy vs. story length for direct retrieval, decomposition only, and the full verify+retry loop"></a>
+      <h3><a href="https://github.com/EllE961/council">council</a></h3>
+      Planner / Researcher / Verifier agents for questions a single retrieval pass can't answer. Direct retrieval: 0%, by construction. Decomposition alone degrades from 88% to 34% as questions get harder; a Verifier-triggered retry holds it at 100% throughout.
+      <br><br><sub>sift-rag's BM25 · multi-agent · symbolic verification</sub>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -74,6 +91,7 @@ Outside of machine learning I play CTFs (mostly reversing and pwn) and build the
 |---|---|
 | [zero-four](https://github.com/EllE961/zero-four) | AlphaZero for Connect Four, trained only by self-play and graded against a perfect solver: Elo 1621, optimal moves on 98.1% of benchmark positions. |
 | [compass-recsys](https://github.com/EllE961/compass-recsys) | Two-stage film recommender on MovieLens-1M: SASRec and a two-tower retriever feeding a LambdaRank ranker, 0.179 NDCG@10 over all 3,706 films. |
+| [sentinel](https://github.com/EllE961/sentinel) | Freezes compass-recsys's EASE model and monitors it on real MovieLens-1M timestamps. Genre drift (PSI) spikes 8-25x in the last window; NDCG@10 doesn't follow -- input drift and output quality tracked separately on purpose. |
 | [Parkinson's voice classifier](https://github.com/EllE961/Parkinson-s-Disease-Kaggle) | Shows that random splits inflate accuracy from 0.78 to 0.90 when the same speakers sit in train and test. |
 | [Amazon Fine Food Reviews](https://github.com/EllE961/Amazon-Fine-Food-Reviews) | Sentiment model on all 568k reviews, 0.899 accuracy, with an analysis of 3-star reviews and duplicates. |
 | [Fake News Detection](https://github.com/EllE961/Fake-News-Detection) | Fake news classifier that measures how much of its 0.990 accuracy comes from the Reuters byline. |
@@ -92,6 +110,8 @@ Outside of machine learning I play CTFs (mostly reversing and pwn) and build the
 
 | Project | What it is |
 |---|---|
+| [forge-align](https://github.com/EllE961/forge-align) | DPO alignment from scratch for forge-llm, with a reward model, a 4-beta sweep, and an evaluation harness built to catch reward hacking -- it found overfitting instead, and says so. |
+| [council](https://github.com/EllE961/council) | Planner, Researcher and Verifier agents for multi-hop questions, measured against single-shot retrieval (0%) and decomposition alone (degrades with difficulty) on 1,800 generated questions. |
 | [Itqahn](https://github.com/EllE961/Itqahn) | Written design for an agent platform that runs a software company: 62 docs, 97 agent role specs and OPA policies, with no running platform yet. |
 | [PenEllE](https://github.com/EllE961/PenEllE) | Experimental research-writing pipeline. The planner turns a thesis into sections, word budgets and search queries; later stages are schemas only. |
 
