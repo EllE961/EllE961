@@ -2,7 +2,7 @@
 
 # Yahya Al Salmi
 
-**I build things from the bottom up so I can measure them.**
+**I build things from scratch, then make them prove it.**
 
 <a href="mailto:yahyaalsalmi961@gmail.com"><img src="https://img.shields.io/badge/email-yahyaalsalmi961%40gmail.com-1f1d1b?style=flat-square&labelColor=0d0c0b" alt="email: yahyaalsalmi961@gmail.com"></a>
 <img src="https://img.shields.io/badge/mostly-python%20%C2%B7%20pytorch-d95926?style=flat-square&labelColor=0d0c0b" alt="mostly Python and PyTorch">
@@ -10,15 +10,22 @@
 
 </div>
 
-The bigger projects here are a Llama-style language model written without `transformers`, a RAG engine with its own
-HNSW index, an AlphaZero agent graded against a perfect solver, a flow-matching image model, a two-stage recommender,
-a multi-agent system measured against a single-shot baseline, and an IDE that draws a repository as a honeycomb. On
-the smaller ones I care about the same thing: an honest evaluation against a simple baseline, and I keep measuring
-after the model is "done" -- whether an aligned model actually got better or just learned to look better
-(`forge-align`), and whether a deployed one is still any good once the input it sees has moved on (`sentinel`). A
-few READMEs here say the baseline won, and that's on purpose.
+```text
+$ whoami
+yahya: takes things apart until they make sense, then builds them again from zero
 
-Outside of machine learning I play CTFs (mostly reversing and pwn) and build the tools I want while doing it.
+$ cat interests.txt
+machine learning      models trained from scratch on one very tired GPU
+reverse engineering   CTFs, mostly rev and pwn
+tooling               the tools I wished existed five minutes ago
+```
+
+Most of what's here started as "how hard can it be?" A language model without `transformers`. A search engine
+with its own vector index. A Connect Four bot that got good by playing itself 186,000 times. Then comes the part I
+actually enjoy: pitting it against the simplest thing that could possibly work. When the simple thing wins, the
+README says so. A baseline you can't beat is a finding, not an embarrassment.
+
+When I'm not training something, I'm reversing something. Same hobby, more hex dumps.
 
 ---
 
