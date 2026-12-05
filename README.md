@@ -96,7 +96,8 @@ README says so. A baseline you can't beat is a finding, not an embarrassment.
 |---|---|
 | [zero-four](https://github.com/EllE961/zero-four) | AlphaZero for Connect Four, trained only by self-play and graded against a perfect solver: Elo 1621, optimal moves on 98.1% of benchmark positions. |
 | [compass-recsys](https://github.com/EllE961/compass-recsys) | Two-stage film recommender on MovieLens-1M: SASRec and a two-tower retriever feeding a LambdaRank ranker, 0.179 NDCG@10 over all 3,706 films. |
-| [sentinel](https://github.com/EllE961/sentinel) | Freezes compass-recsys's EASE model and monitors it on real MovieLens-1M timestamps. Genre drift (PSI) spikes 8-25x in the last window; NDCG@10 doesn't follow -- input drift and output quality tracked separately on purpose. |
+| [sentinel](https://github.com/EllE961/sentinel) | Freezes compass-recsys's EASE model and monitors it on real MovieLens-1M timestamps. Genre drift (PSI) spikes 8-25x in the last window; NDCG@10 doesn't follow, which is why input drift and output quality are tracked separately. |
+| [marja](https://github.com/EllE961/marja) | Arabic-aware search over a real Sultan Qaboos University document: normalisation and light stemming written from scratch lift recall@5 from 0.048 to 0.792 on the same BM25 index. |
 | [Parkinson's voice classifier](https://github.com/EllE961/Parkinson-s-Disease-Kaggle) | Shows that random splits inflate accuracy from 0.78 to 0.90 when the same speakers sit in train and test. |
 | [Amazon Fine Food Reviews](https://github.com/EllE961/Amazon-Fine-Food-Reviews) | Sentiment model on all 568k reviews, 0.899 accuracy, with an analysis of 3-star reviews and duplicates. |
 | [Fake News Detection](https://github.com/EllE961/Fake-News-Detection) | Fake news classifier that measures how much of its 0.990 accuracy comes from the Reuters byline. |
@@ -115,7 +116,7 @@ README says so. A baseline you can't beat is a finding, not an embarrassment.
 
 | Project | What it is |
 |---|---|
-| [forge-align](https://github.com/EllE961/forge-align) | DPO alignment from scratch for forge-llm, with a reward model, a 4-beta sweep, and an evaluation harness built to catch reward hacking -- it found overfitting instead, and says so. |
+| [forge-align](https://github.com/EllE961/forge-align) | DPO alignment from scratch for forge-llm, with a reward model, a 4-beta sweep, and an evaluation harness built to catch reward hacking. It found overfitting instead, and says so. |
 | [council](https://github.com/EllE961/council) | Planner, Researcher and Verifier agents for multi-hop questions, measured against single-shot retrieval (0%) and decomposition alone (degrades with difficulty) on 1,800 generated questions. |
 | [Itqahn](https://github.com/EllE961/Itqahn) | Written design for an agent platform that runs a software company: 62 docs, 97 agent role specs and OPA policies, with no running platform yet. |
 | [PenEllE](https://github.com/EllE961/PenEllE) | Experimental research-writing pipeline. The planner turns a thesis into sections, word budgets and search queries; later stages are schemas only. |
@@ -146,6 +147,7 @@ README says so. A baseline you can't beat is a finding, not an embarrassment.
 
 | Project | What it is |
 |---|---|
+| [bushra](https://github.com/EllE961/bushra) | Arabic congratulation certificates for Quran students: type a name, pick the surah and one of 14 designs drawn in code, download the image. Live at [bushra-quran.vercel.app](https://bushra-quran.vercel.app). |
 | [GitEllE](https://github.com/EllE961/GitEllE) | Git reimplemented in Python to learn its internals: SHA-1 zlib object store, staging index and refs. |
 | [ArcadeHub](https://github.com/EllE961/ArcadeHub) | WinForms arcade launcher in C# with a Snake game written from scratch on a timer loop and GDI+. |
 | [Fikra](https://github.com/EllE961/Fikra) | Expo app for first-time founders: GPT-4o proposes business ideas from a questionnaire, each with a Business Model Canvas. |
