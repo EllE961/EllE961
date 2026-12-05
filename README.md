@@ -15,17 +15,15 @@ $ whoami
 yahya: takes things apart until they make sense, then builds them again from zero
 
 $ cat interests.txt
-machine learning      models trained from scratch on one very tired GPU
-reverse engineering   CTFs, mostly rev and pwn
-tooling               the tools I wished existed five minutes ago
+machine learning   models trained from scratch on one very tired GPU
+tooling            the tools I wished existed five minutes ago
+free time          the occasional CTF
 ```
 
 Most of what's here started as "how hard can it be?" A language model without `transformers`. A search engine
 with its own vector index. A Connect Four bot that got good by playing itself 186,000 times. Then comes the part I
 actually enjoy: pitting it against the simplest thing that could possibly work. When the simple thing wins, the
 README says so. A baseline you can't beat is a finding, not an embarrassment.
-
-When I'm not training something, I'm reversing something. Same hobby, more hex dumps.
 
 ---
 
