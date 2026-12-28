@@ -39,60 +39,60 @@ an embarrassment.
       <br><br><sub>Rust, WebAssembly, React, MCP</sub>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/EllE961/netloom"><img src="https://raw.githubusercontent.com/EllE961/netloom/main/docs/assets/airport.gif" alt="Netloom: the network of an airport is lifted into three floors and a packet climbs through them"></a>
+      <h3><a href="https://github.com/EllE961/netloom">netloom</a></h3>
+      A 3D table for computer networks. Build one, watch a packet climb from cables to networks to routes, take away every part once to see who loses what, and get repairs that were tried before you see them. <a href="https://elle961.github.io/netloom/">Break an airport in the browser</a>.
+      <br><br><sub>TypeScript, three.js, React, MCP</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/EllE961/notewitness"><img src="https://raw.githubusercontent.com/EllE961/notewitness/main/docs/assets/listen.gif" alt="Notewitness: a clip plays under a crowd of voices, the song is named, and the evidence opens"></a>
       <h3><a href="https://github.com/EllE961/notewitness">notewitness</a></h3>
       Names a song from a few seconds of it and shows the evidence. The 98 KB engine and all 56 songs run in the page, so nothing the microphone hears leaves it. Within 12 seconds it names 96% correctly under rain as loud as the music. <a href="https://elle961.github.io/notewitness/">Try it in the browser</a>.
       <br><br><sub>Rust, WebAssembly, React, audio fingerprinting</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/EllE961/Hexis"><img src="https://raw.githubusercontent.com/EllE961/Hexis/main/docs/assets/hero.png" alt="Hexis showing a repository as a honeycomb of hex cells grouped into coloured folder territories"></a>
       <h3><a href="https://github.com/EllE961/Hexis">Hexis</a></h3>
       An IDE that draws your repository as a honeycomb. Files are hex cells and folders are territories, next to an editor, a git panel, a terminal and Claude agents that plan, code and review on the same grid.
       <br><br><sub>React, Express, Tauri, CodeMirror, Claude Agent SDK</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/EllE961/forge-llm"><img src="https://raw.githubusercontent.com/EllE961/forge-llm/main/docs/assets/generate.png" alt="Forge playground: generated text coloured by token surprisal with the top-5 alternatives for a token"></a>
       <h3><a href="https://github.com/EllE961/forge-llm">forge-llm</a></h3>
       A 26.7M-parameter Llama-style model built from scratch: BPE tokenizer, pretraining, a KV-cached decoder captured as a CUDA graph (590 tok/s), speculative decoding and LoRA, plus a playground for looking inside it.
       <br><br><sub>PyTorch, CUDA graphs, FastAPI</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/EllE961/sift-rag"><img src="https://raw.githubusercontent.com/EllE961/sift-rag/main/docs/assets/ui-ask.png" alt="Sift answering a SciFact claim with citation chips and highlighted source spans"></a>
       <h3><a href="https://github.com/EllE961/sift-rag">sift-rag</a></h3>
       Hybrid-search RAG from first principles: BM25, a numba HNSW index, rank fusion and reranking, with citations that point at exact character spans. 0.736 nDCG@10 on SciFact, evaluated on BEIR.
       <br><br><sub>Python, numba, Claude citations, BEIR</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/EllE961/zero-four"><img src="https://raw.githubusercontent.com/EllE961/zero-four/main/docs/assets/ui_play.png" alt="Zero Four app: a Connect Four game with the search's visit bars, Q values and the solver's verdict under each column"></a>
       <h3><a href="https://github.com/EllE961/zero-four">zero-four</a></h3>
       AlphaZero for Connect Four, trained only by self-play for 3.3 hours and graded against a perfect solver it ships with. It picks an optimal move on 98.1% of benchmark positions and rates Elo 1621.
       <br><br><sub>PyTorch, numba, MCTS</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/EllE961/lumen-diffusion"><img src="https://raw.githubusercontent.com/EllE961/lumen-diffusion/main/docs/assets/ui-studio.png" alt="Lumen studio: a grid of generated horse images with the sampler controls and the noise schedule"></a>
       <h3><a href="https://github.com/EllE961/lumen-diffusion">lumen-diffusion</a></h3>
       Flow matching and diffusion from scratch on CIFAR-10, with five samplers and classifier-free guidance. FID-50k 10.86 in 32 steps, and a studio that streams every denoising step.
       <br><br><sub>PyTorch, flow matching, FastAPI</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/EllE961/compass-recsys"><img src="https://raw.githubusercontent.com/EllE961/compass-recsys/main/docs/assets/taste.png" alt="Compass taste builder: five liked films and twelve recommendations, each explained by the films behind it"></a>
       <h3><a href="https://github.com/EllE961/compass-recsys">compass-recsys</a></h3>
       A two-stage film recommender on MovieLens-1M: SASRec and a two-tower retriever feed a LambdaRank ranker, scored over all 3,706 films. 0.179 NDCG@10 and 10.6 ms p50 serving on CPU.
       <br><br><sub>PyTorch, LightGBM, FastAPI</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/EllE961/forge-align"><img src="https://raw.githubusercontent.com/EllE961/forge-align/main/docs/assets/beta_sweep.png" alt="Forge-Align: constraint satisfaction vs. held-out fluency across four DPO beta values"></a>
-      <h3><a href="https://github.com/EllE961/forge-align">forge-align</a></h3>
-      DPO alignment from scratch for <code>forge-llm</code>, built to catch reward hacking if it happens. It didn't: the tightest beta overfit 28 preference pairs and got worse on every axis, the loosest generalised best and came out more fluent, not less -- reported as measured.
-      <br><br><sub>PyTorch, DPO, reward modelling</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/EllE961/council"><img src="https://raw.githubusercontent.com/EllE961/council/main/docs/assets/scaling.png" alt="Council: accuracy vs. story length for direct retrieval, decomposition only, and the full verify+retry loop"></a>
@@ -163,6 +163,7 @@ an embarrassment.
 | Project | What it is |
 |---|---|
 | [kneepoint](https://github.com/EllE961/kneepoint) | Live simulator for web systems: finds the load where a design breaks, the part that runs out first, and which fix helps. In the browser, in a terminal, or for an AI agent. Live at [elle961.github.io/kneepoint](https://elle961.github.io/kneepoint/). |
+| [netloom](https://github.com/EllE961/netloom) | 3D network designer and simulator: follows packets, tries every failure, finds repairs, and writes what to type into the real switches. In the browser, in a terminal, or for an AI agent. Live at [elle961.github.io/netloom](https://elle961.github.io/netloom/). |
 | [notewitness](https://github.com/EllE961/notewitness) | Song recogniser that runs entirely in the browser, and says so when it does not know a song. Live at [elle961.github.io/notewitness](https://elle961.github.io/notewitness/). |
 | [bushra](https://github.com/EllE961/bushra) | Arabic congratulation certificates for Quran students: type a name, pick the surah and one of 14 designs drawn in code, download the image. Live at [bushra-quran.vercel.app](https://bushra-quran.vercel.app). |
 | [GitEllE](https://github.com/EllE961/GitEllE) | Git reimplemented in Python to learn its internals: SHA-1 zlib object store, staging index and refs. |
