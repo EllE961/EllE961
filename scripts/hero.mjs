@@ -1,7 +1,7 @@
 // Render the header scene picture by picture in headless Chrome.
 // node scripts/hero.mjs three-folder font.woff2 out-folder width fps [from to | t:seconds,seconds]
 import { spawn } from 'node:child_process'
-// then: ffmpeg -framerate 24 -i out-folder/%04d.png -c:v libwebp_anim -quality 60 -loop 0 assets/hero.webp (with a rounded mask on the corners)
+// then: python scripts/hero_encode.py out-folder
 import { createServer } from 'node:http'
 import { mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
