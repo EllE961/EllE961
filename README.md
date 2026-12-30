@@ -1,116 +1,92 @@
-<div align="center">
+<a href="https://github.com/EllE961?tab=repositories"><img src="assets/hero.svg" width="100%" alt="Yahya Al Salmi. I take things apart, then build them again from zero."></a>
 
-# Yahya Al Salmi
+<br>
 
-**I build things from scratch, then make them prove it.**
+Most of what's here started as "how hard can it be?" A language model without `transformers`. A Connect Four bot
+that got good by playing itself 186,000 times on one very tired GPU. A song recogniser that fits in a browser tab.
+I build the thing, measure it, and write down what really happened.
 
-<a href="mailto:yahyaalsalmi961@gmail.com"><img src="https://img.shields.io/badge/email-yahyaalsalmi961%40gmail.com-1f1d1b?style=flat-square&labelColor=0d0c0b" alt="email: yahyaalsalmi961@gmail.com"></a>
-<img src="https://img.shields.io/badge/mostly-python%20%C2%B7%20pytorch-d95926?style=flat-square&labelColor=0d0c0b" alt="mostly Python and PyTorch">
-<img src="https://img.shields.io/badge/also-typescript%20%C2%B7%20c%23%20%C2%B7%20rust-3987e5?style=flat-square&labelColor=0d0c0b" alt="also TypeScript, C# and Rust">
+I mostly write Python and PyTorch, then TypeScript, Rust and C#. You can reach me at
+[yahyaalsalmi961@gmail.com](mailto:yahyaalsalmi961@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/yahyaalsalmi/).
 
-</div>
+<br>
 
-```text
-$ whoami
-yahya: takes things apart until they make sense, then builds them again from zero
+<h3><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EllE961/EllE961/main/assets/title-open-dark.svg">
+  <img src="https://raw.githubusercontent.com/EllE961/EllE961/main/assets/title-open-light.svg" width="100%" alt="Open one in your browser">
+</picture></h3>
 
-$ cat interests.txt
-machine learning   models trained from scratch on one very tired GPU
-tooling            the tools I wished existed five minutes ago
-free time          the occasional CTF
-```
+Nothing to install. Pick a card and it runs.
 
-Most of what's here started as "how hard can it be?" A language model without `transformers`. A search engine
-with its own vector index. A Connect Four bot that got good by playing itself 186,000 times. A song recogniser
-that fits in a browser tab. Then comes the part I actually enjoy: pitting it against the simplest thing that
-could possibly work. When the simple thing wins, the README says so. A baseline you can't beat is a finding, not
-an embarrassment.
+<p align="center">
+  <a href="https://elle961.github.io/kneepoint/"><img src="assets/card-kneepoint.gif" width="400" alt="Kneepoint: draw a web system, send it traffic, then break it and see what really caused the failure. Opens the live app."></a>
+  <a href="https://elle961.github.io/netloom/"><img src="assets/card-netloom.gif" width="400" alt="Netloom: an airport network in 3D. Follow a packet through it, then take any part away. Opens the live app."></a>
+  <a href="https://elle961.github.io/notewitness/"><img src="assets/card-notewitness.gif" width="400" alt="Notewitness: names a song from a few seconds of it, even in a noisy room, and shows its evidence. Opens the live app."></a>
+  <a href="https://bushra-quran.vercel.app"><img src="assets/card-bushra.gif" width="400" alt="Bushra: certificates for Quran students in 14 designs, every one drawn in code. Opens the live app."></a>
+</p>
 
----
+<p align="center">Read the code: <a href="https://github.com/EllE961/kneepoint">kneepoint</a>, <a href="https://github.com/EllE961/netloom">netloom</a>, <a href="https://github.com/EllE961/notewitness">notewitness</a>, <a href="https://github.com/EllE961/bushra">bushra</a></p>
 
-## Featured
+<br>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/EllE961/kneepoint"><img src="https://raw.githubusercontent.com/EllE961/kneepoint/main/docs/assets/trailer.gif" alt="Kneepoint: a ticket sale loses its cache, the shared database is swamped, and the checkout goes down with it"></a>
-      <h3><a href="https://github.com/EllE961/kneepoint">kneepoint</a></h3>
-      A live simulator for web systems. Draw one, send traffic through it, switch things off while it runs, and it works out what really caused the failure by replaying the same traffic with one suspect less. <a href="https://elle961.github.io/kneepoint/">Break one in the browser</a>.
-      <br><br><sub>Rust, WebAssembly, React, MCP</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/EllE961/netloom"><img src="https://raw.githubusercontent.com/EllE961/netloom/main/docs/assets/airport.gif" alt="Netloom: the network of an airport is lifted into three floors and a packet climbs through them"></a>
-      <h3><a href="https://github.com/EllE961/netloom">netloom</a></h3>
-      A 3D table for computer networks. Build one, watch a packet climb from cables to networks to routes, take away every part once to see who loses what, and get repairs that were tried before you see them. <a href="https://elle961.github.io/netloom/">Break an airport in the browser</a>.
-      <br><br><sub>TypeScript, three.js, React, MCP</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/EllE961/notewitness"><img src="https://raw.githubusercontent.com/EllE961/notewitness/main/docs/assets/listen.gif" alt="Notewitness: a clip plays under a crowd of voices, the song is named, and the evidence opens"></a>
-      <h3><a href="https://github.com/EllE961/notewitness">notewitness</a></h3>
-      Names a song from a few seconds of it and shows the evidence. The 98 KB engine and all 56 songs run in the page, so nothing the microphone hears leaves it. Within 12 seconds it names 96% correctly under rain as loud as the music. <a href="https://elle961.github.io/notewitness/">Try it in the browser</a>.
-      <br><br><sub>Rust, WebAssembly, React, audio fingerprinting</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/EllE961/Hexis"><img src="https://raw.githubusercontent.com/EllE961/Hexis/main/docs/assets/hero.png" alt="Hexis showing a repository as a honeycomb of hex cells grouped into coloured folder territories"></a>
-      <h3><a href="https://github.com/EllE961/Hexis">Hexis</a></h3>
-      An IDE that draws your repository as a honeycomb. Files are hex cells and folders are territories, next to an editor, a git panel, a terminal and Claude agents that plan, code and review on the same grid.
-      <br><br><sub>React, Express, Tauri, CodeMirror, Claude Agent SDK</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/EllE961/forge-llm"><img src="https://raw.githubusercontent.com/EllE961/forge-llm/main/docs/assets/generate.png" alt="Forge playground: generated text coloured by token surprisal with the top-5 alternatives for a token"></a>
-      <h3><a href="https://github.com/EllE961/forge-llm">forge-llm</a></h3>
-      A 26.7M-parameter Llama-style model built from scratch: BPE tokenizer, pretraining, a KV-cached decoder captured as a CUDA graph (590 tok/s), speculative decoding and LoRA, plus a playground for looking inside it.
-      <br><br><sub>PyTorch, CUDA graphs, FastAPI</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/EllE961/sift-rag"><img src="https://raw.githubusercontent.com/EllE961/sift-rag/main/docs/assets/ui-ask.png" alt="Sift answering a SciFact claim with citation chips and highlighted source spans"></a>
-      <h3><a href="https://github.com/EllE961/sift-rag">sift-rag</a></h3>
-      Hybrid-search RAG from first principles: BM25, a numba HNSW index, rank fusion and reranking, with citations that point at exact character spans. 0.736 nDCG@10 on SciFact, evaluated on BEIR.
-      <br><br><sub>Python, numba, Claude citations, BEIR</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/EllE961/zero-four"><img src="https://raw.githubusercontent.com/EllE961/zero-four/main/docs/assets/ui_play.png" alt="Zero Four app: a Connect Four game with the search's visit bars, Q values and the solver's verdict under each column"></a>
-      <h3><a href="https://github.com/EllE961/zero-four">zero-four</a></h3>
-      AlphaZero for Connect Four, trained only by self-play for 3.3 hours and graded against a perfect solver it ships with. It picks an optimal move on 98.1% of benchmark positions and rates Elo 1621.
-      <br><br><sub>PyTorch, numba, MCTS</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/EllE961/lumen-diffusion"><img src="https://raw.githubusercontent.com/EllE961/lumen-diffusion/main/docs/assets/ui-studio.png" alt="Lumen studio: a grid of generated horse images with the sampler controls and the noise schedule"></a>
-      <h3><a href="https://github.com/EllE961/lumen-diffusion">lumen-diffusion</a></h3>
-      Flow matching and diffusion from scratch on CIFAR-10, with five samplers and classifier-free guidance. FID-50k 10.86 in 32 steps, and a studio that streams every denoising step.
-      <br><br><sub>PyTorch, flow matching, FastAPI</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/EllE961/compass-recsys"><img src="https://raw.githubusercontent.com/EllE961/compass-recsys/main/docs/assets/taste.png" alt="Compass taste builder: five liked films and twelve recommendations, each explained by the films behind it"></a>
-      <h3><a href="https://github.com/EllE961/compass-recsys">compass-recsys</a></h3>
-      A two-stage film recommender on MovieLens-1M: SASRec and a two-tower retriever feed a LambdaRank ranker, scored over all 3,706 films. 0.179 NDCG@10 and 10.6 ms p50 serving on CPU.
-      <br><br><sub>PyTorch, LightGBM, FastAPI</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/EllE961/council"><img src="https://raw.githubusercontent.com/EllE961/council/main/docs/assets/scaling.png" alt="Council: accuracy vs. story length for direct retrieval, decomposition only, and the full verify+retry loop"></a>
-      <h3><a href="https://github.com/EllE961/council">council</a></h3>
-      Planner / Researcher / Verifier agents for questions a single retrieval pass can't answer. Direct retrieval: 0%, by construction. Decomposition alone degrades from 88% to 34% as questions get harder; a Verifier-triggered retry holds it at 100% throughout.
-      <br><br><sub>sift-rag's BM25, multi-agent, symbolic verification</sub>
-    </td>
-  </tr>
-</table>
+<h3><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EllE961/EllE961/main/assets/title-move-dark.svg">
+  <img src="https://raw.githubusercontent.com/EllE961/EllE961/main/assets/title-move-light.svg" width="100%" alt="Your move">
+</picture></h3>
 
----
+You are red, and you can win in three moves. Only one column does it. Click a column to drop your disc.
 
-## Machine learning
+<!-- board -->
+<p align="center"><a href="https://github.com/EllE961/EllE961/blob/main/play/start-1.md"><img src="https://raw.githubusercontent.com/EllE961/EllE961/main/play/board/1-R.svg" width="41" alt="Column 1"></a><a href="https://github.com/EllE961/EllE961/blob/main/play/start-2.md"><img src="https://raw.githubusercontent.com/EllE961/EllE961/main/play/board/2-RRYY.svg" width="41" alt="Column 2"></a><a href="https://github.com/EllE961/EllE961/blob/main/play/start-3.md"><img src="https://raw.githubusercontent.com/EllE961/EllE961/main/play/board/3-YY.svg" width="41" alt="Column 3"></a><a href="https://github.com/EllE961/EllE961/blob/main/play/start-4.md"><img src="https://raw.githubusercontent.com/EllE961/EllE961/main/play/board/4-RYY.svg" width="41" alt="Column 4"></a><a href="https://github.com/EllE961/EllE961/blob/main/play/start-5.md"><img src="https://raw.githubusercontent.com/EllE961/EllE961/main/play/board/5-RRRY.svg" width="41" alt="Column 5"></a><a href="https://github.com/EllE961/EllE961/blob/main/play/start-6.md"><img src="https://raw.githubusercontent.com/EllE961/EllE961/main/play/board/6-empty.svg" width="41" alt="Column 6"></a><a href="https://github.com/EllE961/EllE961/blob/main/play/start-7.md"><img src="https://raw.githubusercontent.com/EllE961/EllE961/main/play/board/7-empty.svg" width="41" alt="Column 7"></a></p>
+<!-- /board -->
+
+<p align="center">Every answer comes from the perfect solver in <a href="https://github.com/EllE961/zero-four">zero-four</a>.</p>
+
+<br>
+
+<h3><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EllE961/EllE961/main/assets/title-scratch-dark.svg">
+  <img src="https://raw.githubusercontent.com/EllE961/EllE961/main/assets/title-scratch-light.svg" width="100%" alt="Built from scratch">
+</picture></h3>
+
+Models and engines written from the first line, then measured.
+
+<p align="center">
+  <a href="https://github.com/EllE961/forge-llm"><img src="assets/card-forge-llm.gif" width="264" alt="forge-llm: a language model written from the tokenizer up, 590 tokens a second"></a>
+  <a href="https://github.com/EllE961/zero-four"><img src="assets/card-zero-four.gif" width="264" alt="zero-four: Connect Four learned only by playing itself, 98.1% perfect moves"></a>
+  <a href="https://github.com/EllE961/lumen-diffusion"><img src="assets/card-lumen-diffusion.gif" width="264" alt="lumen-diffusion: an image model trained from nothing, turning noise into pictures"></a>
+  <a href="https://github.com/EllE961/sift-rag"><img src="assets/card-sift-rag.gif" width="264" alt="sift-rag: a search engine that answers and points at the exact words"></a>
+  <a href="https://github.com/EllE961/compass-recsys"><img src="assets/card-compass-recsys.gif" width="264" alt="compass-recsys: film picks that explain themselves, from 3,706 films in 10.6 ms"></a>
+  <a href="https://github.com/EllE961/council"><img src="assets/card-council.gif" width="264" alt="council: three agents, where a verifier sends weak answers back"></a>
+</p>
+
+<br>
+
+<h3><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EllE961/EllE961/main/assets/title-tools-dark.svg">
+  <img src="https://raw.githubusercontent.com/EllE961/EllE961/main/assets/title-tools-light.svg" width="100%" alt="Tools">
+</picture></h3>
+
+The ones I wished existed five minutes earlier.
+
+<p align="center">
+  <a href="https://github.com/EllE961/Hexis"><img src="assets/card-hexis.gif" width="400" alt="Hexis: a code editor that draws your repository as a honeycomb, where every file is a cell"></a>
+  <a href="https://github.com/EllE961/ghidra-decompile-all"><img src="assets/card-ghidra.gif" width="400" alt="ghidra-decompile-all: turns a whole program back into one searchable C file"></a>
+</p>
+
+<br>
+
+<h3><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EllE961/EllE961/main/assets/title-rest-dark.svg">
+  <img src="https://raw.githubusercontent.com/EllE961/EllE961/main/assets/title-rest-light.svg" width="100%" alt="Everything else">
+</picture></h3>
+
+<details>
+<summary><b>Machine learning</b>, 17 projects</summary>
+<br>
 
 | Project | What it is |
 |---|---|
-| [zero-four](https://github.com/EllE961/zero-four) | AlphaZero for Connect Four, trained only by self-play and graded against a perfect solver: Elo 1621, optimal moves on 98.1% of benchmark positions. |
-| [compass-recsys](https://github.com/EllE961/compass-recsys) | Two-stage film recommender on MovieLens-1M: SASRec and a two-tower retriever feeding a LambdaRank ranker, 0.179 NDCG@10 over all 3,706 films. |
 | [sentinel](https://github.com/EllE961/sentinel) | Freezes compass-recsys's EASE model and monitors it on real MovieLens-1M timestamps. Genre drift (PSI) spikes 8-25x in the last window; NDCG@10 doesn't follow, which is why input drift and output quality are tracked separately. |
 | [marja](https://github.com/EllE961/marja) | Arabic-aware search over a real Sultan Qaboos University document: normalisation and light stemming written from scratch lift recall@5 from 0.057 to 0.811 on the same BM25 index. |
 | [Parkinson's voice classifier](https://github.com/EllE961/Parkinson-s-Disease-Kaggle) | Shows that random splits inflate accuracy from 0.78 to 0.90 when the same speakers sit in train and test. |
@@ -121,51 +97,60 @@ an embarrassment.
 | [Novel genre classification](https://github.com/EllE961/Automated-Multi-Genre-Classification-of-Novels) | Group project tagging 762 Project Gutenberg books with ten genres, 0.49 macro F1. |
 | [Movie recommender](https://github.com/EllE961/Movie-Recommendation-System) | MovieLens SVD compared against bias and k-NN baselines, with learned movie similarities. |
 | [Customer segmentation](https://github.com/EllE961/Mall-Customer-Segmentation-Data-KMeans) | KMeans with k chosen by silhouette and checked for stability across 20 seeds. |
-| [Titanic](https://github.com/EllE961/Titanic-Survival-Prediction) · [Iris](https://github.com/EllE961/Iris-Flower-Classification) · [Loan](https://github.com/EllE961/Loan-Prediction) | Classic tabular problems, each cross-validated against the simplest rule that could beat it. |
+| [Titanic](https://github.com/EllE961/Titanic-Survival-Prediction), [Iris](https://github.com/EllE961/Iris-Flower-Classification), [Loan](https://github.com/EllE961/Loan-Prediction) | Classic tabular problems, each cross-validated against the simplest rule that could beat it. |
 | [chess-ai](https://github.com/EllE961/chess-ai) | Experimental AlphaZero-style agent: policy/value net, MCTS self-play, screen board detection and mouse automation. |
 | [Coin collector RL](https://github.com/EllE961/RLAgent-curriculum-) | Unity ML-Agents arena where 12 PPO agents learn to collect coins and avoid obstacles. |
 | [TextProcessor](https://github.com/EllE961/TextProcessor-EllE) | Tkinter app that paraphrases and summarizes text with two T5 models. |
 | [100 DS/ML projects](https://github.com/EllE961/DataScience-ML-Projects) | My checklist of 100 project ideas with datasets, linked to the ones I've finished. |
 
-## LLM and agents
+</details>
+
+<details>
+<summary><b>Language models and agents</b>, 3 projects</summary>
+<br>
 
 | Project | What it is |
 |---|---|
 | [forge-align](https://github.com/EllE961/forge-align) | DPO alignment from scratch for forge-llm, with a reward model, a 4-beta sweep, and an evaluation harness built to catch reward hacking. It found overfitting instead, and says so. |
-| [council](https://github.com/EllE961/council) | Planner, Researcher and Verifier agents for multi-hop questions, measured against single-shot retrieval (0%) and decomposition alone (degrades with difficulty) on 1,800 generated questions. |
 | [Itqahn](https://github.com/EllE961/Itqahn) | Written design for an agent platform that runs a software company: 62 docs, 97 agent role specs and OPA policies, with no running platform yet. |
 | [PenEllE](https://github.com/EllE961/PenEllE) | Experimental research-writing pipeline. The planner turns a thesis into sections, word budgets and search queries; later stages are schemas only. |
 
-## Computer vision
+</details>
+
+<details>
+<summary><b>Computer vision</b>, 5 projects</summary>
+<br>
 
 | Project | What it is |
 |---|---|
-| [lumen-diffusion](https://github.com/EllE961/lumen-diffusion) | Flow matching and diffusion from scratch on CIFAR-10: FID-50k 10.86 with 32 sampling steps. |
 | [CarDetection](https://github.com/EllE961/CarDetection) | YOLOv8 vehicle tracking with zone-to-zone traffic counts. |
 | [Digit Recognizer](https://github.com/EllE961/Digit-Recognizer-Application) | Tkinter drawing pad that reads handwritten digits with a Keras CNN, 99.01% on the MNIST test set. |
 | [Color Detection](https://github.com/EllE961/Color-Detection) | PyQt5 webcam app that boxes and names 44 colors from hand-written HSV ranges in OpenCV. |
 | [Face Mask Detection](https://github.com/EllE961/Face-Mask-Detection) | Faster R-CNN that finds faces and classifies them as masked or unmasked. |
 | [Face recognition](https://github.com/EllE961/real-time-face-recognition-system) | PyQt5 app for registering faces and recognizing them in real time. |
 
-## Security and CTFs
+</details>
+
+<details>
+<summary><b>Security</b>, 6 projects</summary>
+<br>
 
 | Project | What it is |
 |---|---|
-| [ghidra-decompile-all](https://github.com/EllE961/ghidra-decompile-all) | Ghidra script that dumps every decompiled function in a program to one C-style text file. |
 | [pwnelle](https://github.com/EllE961/pwnelle) | Static ELF triage for pwn: protections, interesting functions, ROP gadgets and ranked exploit paths. |
 | [SmartHunter](https://github.com/EllE961/smarthunter) | Scans a file for hidden strings and flags across 11 encodings, ranked by confidence. |
 | [CTF Task Tracker](https://github.com/EllE961/CTF-Task-Tracker-bot) | Discord bot that tracks a team's CTF challenges and scaffolds a matching GitHub repo. |
 | [LA CTF 2025: McFlagChecker](https://github.com/EllE961/LA-CTF-McFlagChecker) | Reversing a Minecraft datapack flag checker by inverting a GF(251) matrix and discrete logs. |
-| [DamCTF 2025](https://github.com/EllE961/damctf2025-writeup) · [UMDCTF 2025](https://github.com/EllE961/UMDCTF2025Writeup) | Write-ups across pwn, rev, crypto, misc and OSINT, each with a solver. |
+| [DamCTF 2025](https://github.com/EllE961/damctf2025-writeup), [UMDCTF 2025](https://github.com/EllE961/UMDCTF2025Writeup) | Write-ups across pwn, rev, crypto, misc and OSINT, each with a solver. |
 
-## Tools, apps and games
+</details>
+
+<details>
+<summary><b>Apps and games</b>, 7 projects</summary>
+<br>
 
 | Project | What it is |
 |---|---|
-| [kneepoint](https://github.com/EllE961/kneepoint) | Live simulator for web systems: finds the load where a design breaks, the part that runs out first, and which fix helps. In the browser, in a terminal, or for an AI agent. Live at [elle961.github.io/kneepoint](https://elle961.github.io/kneepoint/). |
-| [netloom](https://github.com/EllE961/netloom) | 3D network designer and simulator: follows packets, tries every failure, finds repairs, and writes what to type into the real switches. In the browser, in a terminal, or for an AI agent. Live at [elle961.github.io/netloom](https://elle961.github.io/netloom/). |
-| [notewitness](https://github.com/EllE961/notewitness) | Song recogniser that runs entirely in the browser, and says so when it does not know a song. Live at [elle961.github.io/notewitness](https://elle961.github.io/notewitness/). |
-| [bushra](https://github.com/EllE961/bushra) | Arabic congratulation certificates for Quran students: type a name, pick the surah and one of 14 designs drawn in code, download the image. Live at [bushra-quran.vercel.app](https://bushra-quran.vercel.app). |
 | [GitEllE](https://github.com/EllE961/GitEllE) | Git reimplemented in Python to learn its internals: SHA-1 zlib object store, staging index and refs. |
 | [ArcadeHub](https://github.com/EllE961/ArcadeHub) | WinForms arcade launcher in C# with a Snake game written from scratch on a timer loop and GDI+. |
 | [Fikra](https://github.com/EllE961/Fikra) | Expo app for first-time founders: GPT-4o proposes business ideas from a questionnaire, each with a Business Model Canvas. |
@@ -174,8 +159,10 @@ an embarrassment.
 | [reactplayground](https://github.com/EllE961/reactplayground) | Expo app with a live Flexbox playground and stack, tab and drawer navigator demos. |
 | [prodmanager](https://github.com/EllE961/prodmanager) | React and Bootstrap product manager UI (its first scaffold is [product-management-app](https://github.com/EllE961/product-management-app)). |
 
+</details>
+
 <details>
-<summary><b>Coursework</b></summary>
+<summary><b>Coursework</b>, 5 projects</summary>
 <br>
 
 | Project | What it is |
