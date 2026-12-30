@@ -1,4 +1,4 @@
-<a href="https://github.com/EllE961?tab=repositories"><img src="assets/hero.svg" width="100%" alt="Yahya Al Salmi. I take things apart, then build them again from zero."></a>
+<a href="https://github.com/EllE961?tab=repositories"><img src="assets/hero.webp" width="100%" alt="Yahya Al Salmi. The name is built from blocks that come apart, become a sound wave and a Connect Four board, then build the name again. I take things apart, then build them again from zero."></a>
 
 <br>
 
