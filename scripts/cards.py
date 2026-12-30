@@ -26,6 +26,8 @@ CARDS = {
                 "netloom-airport.gif", (206, 98, 640, 368), [(2.0, 14.0)], 1.7, 12, 128),
     "notewitness": (BIG, BLUE, "notewitness", "Names a song from a few seconds of it, even in a noisy room, and shows its evidence.",
                     "notewitness-listen.gif", (12, 40, 696, 400), [(0.2, 8.6)], 1.3, 12, 128),
+    "keywarren": (BIG, EMBER, "keywarren", "A company network as an island. See who could take it over, and repair it with server consoles.",
+                  "keywarren-week.gif", (322, 58, 678, 390), [(0, 16)], 1.7, 12, 128),
     "bushra": (BIG, PURPLE, "bushra", "Certificates for Quran students in 14 designs, every one of them drawn in code.",
                "bushra-hero.png", None, None, 1, 10, 128),
     "forge-llm": (SMALL, EMBER, "590 tokens a second", "forge-llm, a language model written from the tokenizer up",
